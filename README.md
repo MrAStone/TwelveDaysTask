@@ -1,6 +1,4 @@
 ```csharp
-
-
 namespace TwelveDaysTask
 {
     internal class Program
@@ -30,5 +28,4 @@ namespace TwelveDaysTask
         }
     }
 }
-
 ```
